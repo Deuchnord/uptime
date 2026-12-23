@@ -4,17 +4,17 @@
     "url": "https://deuchnord.fr",
     "icon": "https://icons.duckduckgo.com/ip3/deuchnord.fr.ico",
     "slug": "deuchnord-fr",
-    "status": "up",
+    "status": "down",
     "uptime": "98.96%",
-    "uptimeDay": "38.10%",
-    "uptimeWeek": "74.48%",
-    "uptimeMonth": "86.56%",
+    "uptimeDay": "97.85%",
+    "uptimeWeek": "77.66%",
+    "uptimeMonth": "86.52%",
     "uptimeYear": "95.43%",
     "time": 794,
     "timeDay": 658,
-    "timeWeek": 610,
+    "timeWeek": 599,
     "timeMonth": 758,
-    "timeYear": 755,
+    "timeYear": 756,
     "dailyMinutesDown": {
       "2026-01-18": 208,
       "2026-01-19": 307,
@@ -81,7 +81,8 @@
       "2026-12-17": 584,
       "2026-12-20": 324,
       "2026-12-22": 129,
-      "2026-12-21": 762
+      "2026-12-21": 762,
+      "2026-12-23": 16
     }
   },
   {
@@ -90,16 +91,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/deuchnord.fr.ico",
     "slug": "activity-pub-on-deuchnord-fr",
     "status": "down",
-    "uptime": "96.35%",
+    "uptime": "96.29%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
-    "uptimeYear": "87.81%",
+    "uptimeYear": "87.58%",
     "time": 910,
     "timeDay": 267,
-    "timeWeek": 3915,
+    "timeWeek": 332,
     "timeMonth": 1135,
-    "timeYear": 869,
+    "timeYear": 871,
     "dailyMinutesDown": {
       "2026-01-18": 208,
       "2026-01-19": 307,
@@ -155,7 +156,8 @@
       "2026-09-11": 692,
       "2026-09-12": 57,
       "2026-11-07": 249,
-      "2026-12-22": 346,
+      "2026-12-23": 114,
+      "2026-12-22": 1440,
       "2026-12-21": 1440,
       "2026-12-20": 1440,
       "2026-12-19": 1440,
@@ -195,15 +197,15 @@
     "url": "https://tech.deuchnord.fr",
     "icon": "https://icons.duckduckgo.com/ip3/tech.deuchnord.fr.ico",
     "slug": "deuch-tech",
-    "status": "up",
-    "uptime": "99.02%",
-    "uptimeDay": "38.75%",
-    "uptimeWeek": "78.10%",
-    "uptimeMonth": "87.50%",
+    "status": "down",
+    "uptime": "99.03%",
+    "uptimeDay": "98.58%",
+    "uptimeWeek": "78.04%",
+    "uptimeMonth": "87.49%",
     "uptimeYear": "95.59%",
-    "time": 1872,
+    "time": 1873,
     "timeDay": 2213,
-    "timeWeek": 4135,
+    "timeWeek": 2076,
     "timeMonth": 2749,
     "timeYear": 1877,
     "dailyMinutesDown": {
@@ -270,7 +272,8 @@
       "2026-12-17": 575,
       "2026-12-20": 315,
       "2026-12-22": 129,
-      "2026-12-21": 753
+      "2026-12-21": 753,
+      "2026-12-23": 6
     }
   },
   {
@@ -286,7 +289,7 @@
     "uptimeYear": "100.00%",
     "time": 766,
     "timeDay": 497,
-    "timeWeek": 676,
+    "timeWeek": 668,
     "timeMonth": 733,
     "timeYear": 769,
     "dailyMinutesDown": {}
@@ -304,7 +307,7 @@
     "uptimeYear": "100.00%",
     "time": 322,
     "timeDay": 281,
-    "timeWeek": 298,
+    "timeWeek": 285,
     "timeMonth": 371,
     "timeYear": 314,
     "dailyMinutesDown": {}
@@ -314,15 +317,15 @@
     "url": "https://paste.deuchnord.fr",
     "icon": "https://icons.duckduckgo.com/ip3/paste.deuchnord.fr.ico",
     "slug": "privatebin",
-    "status": "up",
+    "status": "down",
     "uptime": "98.41%",
-    "uptimeDay": "39.09%",
-    "uptimeWeek": "78.25%",
+    "uptimeDay": "98.94%",
+    "uptimeWeek": "78.24%",
     "uptimeMonth": "87.59%",
     "uptimeYear": "92.94%",
     "time": 855,
     "timeDay": 772,
-    "timeWeek": 689,
+    "timeWeek": 687,
     "timeMonth": 744,
     "timeYear": 796,
     "dailyMinutesDown": {
@@ -397,7 +400,8 @@
       "2026-12-17": 570,
       "2026-12-20": 310,
       "2026-12-22": 129,
-      "2026-12-21": 748
+      "2026-12-21": 748,
+      "2026-12-23": 0
     }
   }
 ]
