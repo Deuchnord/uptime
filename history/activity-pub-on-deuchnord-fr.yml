@@ -1,7 +1,7 @@
 url: https://deuchnord.fr/.well-known/webfinger?resource=acct:blog@deuchnord.fr
 status: down
-code: 0
-responseTime: 0
-lastUpdated: 2026-12-24T03:11:42.971Z
+code: 502
+responseTime: 301
+lastUpdated: 2026-12-25T02:55:11.504Z
 startTime: 2023-02-05T09:53:34.000Z
 generator: Upptime <https://github.com/upptime/upptime>
