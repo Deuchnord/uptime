@@ -4,13 +4,13 @@
     "url": "https://deuchnord.fr",
     "icon": "https://icons.duckduckgo.com/ip3/deuchnord.fr.ico",
     "slug": "deuchnord-fr",
-    "status": "up",
+    "status": "down",
     "uptime": "98.77%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "64.94%",
-    "uptimeMonth": "76.33%",
-    "uptimeYear": "94.45%",
-    "time": 794,
+    "uptimeDay": "99.32%",
+    "uptimeWeek": "68.21%",
+    "uptimeMonth": "76.31%",
+    "uptimeYear": "94.44%",
+    "time": 795,
     "timeDay": 508,
     "timeWeek": 604,
     "timeMonth": 748,
@@ -87,7 +87,8 @@
       "2026-12-25": 787,
       "2026-12-27": 975,
       "2026-12-26": 480,
-      "2026-12-29": 400
+      "2026-12-29": 400,
+      "2026-12-31": 10
     }
   },
   {
@@ -95,13 +96,13 @@
     "url": "https://tech.deuchnord.fr",
     "icon": "https://icons.duckduckgo.com/ip3/tech.deuchnord.fr.ico",
     "slug": "deuch-tech",
-    "status": "up",
+    "status": "down",
     "uptime": "98.85%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "65.23%",
-    "uptimeMonth": "77.34%",
+    "uptimeDay": "99.65%",
+    "uptimeWeek": "68.54%",
+    "uptimeMonth": "77.33%",
     "uptimeYear": "94.61%",
-    "time": 1885,
+    "time": 1886,
     "timeDay": 3040,
     "timeWeek": 2090,
     "timeMonth": 2777,
@@ -176,7 +177,8 @@
       "2026-12-25": 778,
       "2026-12-27": 976,
       "2026-12-26": 470,
-      "2026-12-29": 390
+      "2026-12-29": 390,
+      "2026-12-31": 5
     }
   },
   {
@@ -220,13 +222,13 @@
     "url": "https://paste.deuchnord.fr",
     "icon": "https://icons.duckduckgo.com/ip3/paste.deuchnord.fr.ico",
     "slug": "privatebin",
-    "status": "up",
+    "status": "down",
     "uptime": "98.26%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "68.95%",
+    "uptimeDay": "99.98%",
+    "uptimeWeek": "72.31%",
     "uptimeMonth": "78.29%",
     "uptimeYear": "92.03%",
-    "time": 879,
+    "time": 880,
     "timeDay": 553,
     "timeWeek": 2207,
     "timeMonth": 1131,
@@ -309,7 +311,8 @@
       "2026-12-25": 412,
       "2026-12-27": 976,
       "2026-12-26": 465,
-      "2026-12-29": 386
+      "2026-12-29": 386,
+      "2026-12-31": 0
     }
   }
 ]
